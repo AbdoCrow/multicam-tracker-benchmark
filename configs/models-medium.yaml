@@ -1,0 +1,12 @@
+device: cuda:0
+half: true
+image_size: 640
+pose_size: 256
+person_batch: 4
+confidence_floor: 0.05
+masks: true
+segmentation: ../models/yolo26m-seg.pt
+detection: ../models/yolo26s.pt
+pose: ../models/yolo26n-pose.pt
+person: ../models/osnet_x1_0_msmt17.pt
+object: ../models/dinov2_vits14.safetensors

@@ -1,0 +1,18 @@
+{
+  "description": "Single-reviewer approximate visible bag boxes drawn on original WILDTRACK frames for these demos. Coordinates are source pixels. These are independent project spot checks; the WILDTRACK release labels people.",
+  "accepted_bag_classes": ["backpack", "handbag", "suitcase"],
+  "samples": [
+    {"sequence":"red-backpack","camera":"C7","frame":905,"person_id":"451","xyxy":[1105,631,1240,829]},
+    {"sequence":"red-backpack","camera":"C7","frame":910,"person_id":"451","xyxy":[966,564,1075,755]},
+    {"sequence":"red-backpack","camera":"C4","frame":960,"person_id":"451","xyxy":[1772,452,1879,630]},
+    {"sequence":"red-backpack","camera":"C4","frame":965,"person_id":"451","xyxy":[1735,458,1840,637]},
+    {"sequence":"black-gear-bag","camera":"C7","frame":1670,"person_id":"617","xyxy":[1333,679,1492,974]},
+    {"sequence":"black-gear-bag","camera":"C7","frame":1675,"person_id":"617","xyxy":[1093,706,1242,997]},
+    {"sequence":"black-gear-bag","camera":"C4","frame":1735,"person_id":"617","xyxy":[1451,500,1563,775]},
+    {"sequence":"black-gear-bag","camera":"C4","frame":1740,"person_id":"617","xyxy":[1225,497,1330,773]},
+    {"sequence":"overlapping-backpack","camera":"C1","frame":1150,"person_id":"175","xyxy":[1581,513,1665,692]},
+    {"sequence":"overlapping-backpack","camera":"C1","frame":1155,"person_id":"175","xyxy":[1340,514,1418,693]},
+    {"sequence":"overlapping-backpack","camera":"C4","frame":1180,"person_id":"175","xyxy":[724,584,848,828]},
+    {"sequence":"overlapping-backpack","camera":"C4","frame":1185,"person_id":"175","xyxy":[323,589,497,852]}
+  ]
+}

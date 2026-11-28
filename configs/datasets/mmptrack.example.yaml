@@ -1,0 +1,12 @@
+adapter: mmptrack
+dataset: MMPTrack
+sequence: retail-session01
+split: dev
+environment: indoor
+root: ../../data/MMPTrack/retail/session01
+# Use the native suffix from rgb_[frameid]_[cameraid].jpg and its paired .json.
+cameras:
+  - {id: retail1, native_id: "1", folder: ".", fps: 15, offset: 0}
+  - {id: retail2, native_id: "2", folder: ".", fps: 15, offset: 0}
+edges:
+  - {from: retail1, to: retail2, kind: overlap}

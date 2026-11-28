@@ -1,0 +1,14 @@
+adapter: staged
+dataset: team
+sequence: session01
+split: dev
+environment: indoor
+root: ../../data/staged/session01
+annotations: events.json
+coverage: [mot, global, retrieval, events, anchors, chains]
+cameras:
+  - {id: roomA, media: roomA.mp4, cvat: roomA.xml, fps: 30, offset: 0}
+  - {id: roomB, media: roomB.mp4, cvat: roomB.xml, fps: 30, offset: 0}
+edges:
+  - {from: roomA, to: roomB, kind: blind, min: 1.0, max: 12.0}
+  - {from: roomB, to: roomA, kind: blind, min: 1.0, max: 12.0}

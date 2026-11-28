@@ -1,0 +1,25 @@
+output: ../runs
+generate_fixture: ../data/synthetic/manifest.json
+datasets: [../data/synthetic/manifest.json]
+candidates: [botsort, deepocsort, bytetrack]
+classes: [person, laptop, backpack, handbag, suitcase, bottle]
+sample_fps: {indoor: 10, outdoor: 15}
+models: models.yaml
+settings:
+  lost_seconds: 1.0
+  cmc: false
+  person_cadence: 5
+  min_quality: 0.55
+  merge_score: 0.82
+  possible_score: 0.62
+  ambiguity_margin: 0.06
+  anchor_iou: 0.70
+  settle_seconds: 0.3
+  contact_seconds: 0.2
+  movement_fraction: 0.04
+  velocity_cosine: 0.7
+  event_tolerance: 1.5
+  max_ground_distance: 1.5
+  overlap_tolerance: 0.18
+  distinct_classes: [laptop, backpack, handbag, suitcase]
+variants: [full, no_topology, no_anchors, unmasked, no_custody]

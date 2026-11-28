@@ -1,0 +1,16 @@
+adapter: tao
+dataset: TAO
+sequence: video01
+split: dev
+environment: outdoor
+root: ../../data/TAO
+annotations: annotations/validation.json
+video_id: 1  # Replace with the selected native video ID.
+frames_dir: frames
+class_map:
+  laptop_computer: laptop
+  backpack: backpack
+  bottle: bottle
+  suitcase: suitcase
+cameras: [{id: tao, fps: 1}]
+edges: []

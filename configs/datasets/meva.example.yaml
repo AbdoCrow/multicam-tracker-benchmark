@@ -1,0 +1,16 @@
+adapter: meva
+dataset: MEVA
+sequence: school
+split: dev
+environment: outdoor
+root: ../../data/MEVA
+annotations: activities.json
+file_index: file-index.json
+cameras:
+  - id: G330
+    media: 2018-03-11.13-50-00.13-54-59.school.G330.r13.avi
+    file_id: 2018-03-11.13-50-00.13-54-59.school.G330.avi
+    annotation_first_frame: 1
+    fps: 30
+    offset: 0
+edges: []
